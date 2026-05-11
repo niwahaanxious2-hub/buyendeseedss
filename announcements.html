@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Announcements - Buyende Seed Secondary School</title>
+<link rel="icon" type="image/png" href="badge.png">
+
+<style>
+
+/* ===== GENERAL STYLING ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== HEADER (UPDATED PROFESSIONAL LAYOUT) ===== */
+header {
+    display: flex; /* Arrange items in a row */
+    justify-content: space-between; /* Space between left, center, right */
+    align-items: center; /* Align vertically */
+    background: #1565C0; /* Blue */
+    color: white;
+    padding: 10px 20px;
+    border-bottom: 5px solid #FFD700; /* Gold separator */
+}
+
+/* LEFT: LOGO */
+.logo img {
+    width: 80px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 10%;
+}
+
+.header-center {
+display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+/* CENTER: SCHOOL INFO */
+.school-info {
+    text-align: center;
+    margin: 0;
+}
+
+.school-info h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.school-motto {
+    text-align: center;
+    margin: 5px 0 0;
+}
+
+.school-motto p {
+    margin: 0;
+    font-style: italic;
+}
+
+/* RIGHT: CONTACT */
+.contact {
+    text-align: right;
+    font-size: 14px;
+}
+
+.contact p {
+    margin: 3px 0;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    background: #1565C0; /* Blue */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: block;
+}
+
+nav a:hover {
+    background: #0D47A1; /* Darker blue */
+}
+
+/* ===== PAGE TITLE SECTION ===== */
+.page-title-section {
+    background: linear-gradient(135deg, #00FF00 0%, #1976D2 100%);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.page-title-section h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.page-title-section p {
+    margin: 10px 0 0;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* ===== ANNOUNCEMENTS CONTAINER ===== */
+.announcements-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ===== ANNOUNCEMENT CARD ===== */
+.announcement-card {
+    background: #E8F5E9;
+    border-left: 5px solid #00FF00;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.announcement-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-3px);
+}
+
+.announcement-date {
+    display: inline-block;
+    background: #1565C0;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.announcement-card h3 {
+    margin: 12px 0 8px;
+    color: #1565C0;
+    font-size: 22px;
+}
+
+.announcement-card p {
+    margin: 0 0 10px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.announcement-card .category {
+    display: inline-block;
+    background: #E3F2FD;
+    color: #1565C0;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* ===== NO ANNOUNCEMENTS MESSAGE ===== */
+.no-announcements {
+    text-align: center;
+    padding: 40px 20px;
+    color: #999;
+}
+
+.no-announcements p {
+    font-size: 18px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #1565C0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .page-title-section h1 {
+        font-size: 28px;
+    }
+
+    .page-title-section p {
+        font-size: 16px;
+    }
+
+    .announcement-card {
+        padding: 20px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+/* ===== ANNOUNCEMENT BANNER ===== */
+#announcementBanner {
+    background: linear-gradient(90deg, #00ff37 0%, #FFC700 50%, #FFD700 100%);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    overflow: hidden;
+    border-bottom: 3px solid #1565C0;
+    position: relative;
+}
+
+#announcementBanner.slide-in {
+    animation: slideInHorizontal 0.8s ease-out;
+}
+
+.announcement-text {
+    color: #1565C0;
+    font-weight: bold;
+    font-size: 16px;
+    white-space: nowrap;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.announcement-category {
+    background: #1565C0;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* Slide in animation from right to left */
+@keyframes slideInHorizontal {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="header-center">
+        <div class="logo">
+            <img src="badge.png" alt="School Badge">
+        </div>
+
+        <div class="school-info">
+            <h1>BUYENDE SEED SECONDARY SCHOOL</h1>
+            <div class="school-motto">
+                <p>DISCIPLINE AND HARDWORK</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact">
+        <p>Buyende  District, Uganda</p>
+        <p>Tel: +256757958430</p>
+        <p>Email: buyendeseedss@gmail.com</p>
+    </div>
+</header>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academics.html">Academics</a>
+    <a href="cocurricular.html">Cocurricular</a>
+    <a href="contact.html">Contact</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="announcements.html">Announcements</a>
+</nav>
+
+<!-- ===== ANNOUNCEMENT BANNER ===== -->
+<div id="announcementBanner">
+    <span class="announcement-text" id="announcementText">Welcome to Buyende Seed Secondary School</span>
+    <span class="announcement-category" id="announcementCategory">News</span>
+</div>
+
+<!-- ===== PAGE TITLE ===== -->
+<section class="page-title-section">
+    <h1>Announcements</h1>
+    <p>Important updates and news from Buyende Seed Secondary School</p>
+</section>
+
+<!-- ===== ANNOUNCEMENTS ===== -->
+<div class="announcements-container">
+    
+    <!-- Announcement 1 -->
+    <div class="announcement-card">
+        <span class="announcement-date">April, 2026</span>
+        <h3>School Reopens - Term 2 2026</h3>
+        <p>All students are hereby notified that school will reopen on <strong>25th May, 2026</strong> for the second term of the academic year 2026. Please ensure you are back in the reporting time 8:00am - 6:00 PM on the reopening day. All returning students should pay atleast 60% of school fees and required materials.</p>
+        <span class="category">Academic</span>
+    </div>
+
+    <!-- Announcement 2 -->
+    <div class="announcement-card">
+        <span class="announcement-date">April 25, 2026</span>
+        <h3>Sports Day - Save the Date</h3>
+        <p>Buyende Seed Secondary School will be hosting its annual Sports Day on <strong>June 15, 2026</strong>. All students are encouraged to participate in various sporting activities including athletics, volleyball, netball, and football. Registration for events will open on May 25, 2026.</p>
+        <span class="category">Co-curricular</span>
+    </div>
+
+    <!-- Announcement 3 -->
+    <div class="announcement-card">
+        <span class="announcement-date">April 20, 2026</span>
+        <h3>Beginning of term two exams</h3>
+        <p>This is to iform all students that the beginning of Term Two examinations will commence on <strong>Monday, 12th May 2026</strong>. Students are advised to report on time and prepare for all examinations.</p>
+        <span class="category">Academic</span>
+    </div>
+
+    <!-- Announcement 4 -->
+    <div class="announcement-card">
+        <span class="announcement-date">April 15, 2026</span>
+        <h3>Science Club Meeting - New Members Welcome</h3>
+        <p>The Science Club invites all interested students to its inaugural meeting of the term on <strong>Friday, 29th May 2026</strong> at 4:00 PM in the Science Block. This term, we will be exploring robotics and renewable energy projects. No prior experience necessary - all are welcome!</p>
+        <span class="category">Co-curricular</span>
+    </div>
+
+    <!-- Announcement 5 -->
+    <div class="announcement-card">
+        <span class="announcement-date">April 10, 2026</span>
+        <h3>Updated School Uniform Policy</h3>
+        <p>Effective from Term 2, a new school uniform policy has been implemented. All students must wear the complete uniform as per the school's specifications. The new uniform includes updated designs and colors. Detailed specifications are available at the administration office. Compliance is mandatory from the first day of school.</p>
+        <span class="category">Administration</span>
+    </div>
+
+    <!-- Announcement 6 -->
+    <div class="announcement-card">
+        <span class="announcement-date">April 5, 2026</span>
+        <h3>First Term Results Available</h3>
+        <p>Parents/guardians are informed that first term examination results for all students are now available for collection from the academic office. Results can be collected during working hours (Monday to Friday, 8:00 AM to 4:00 PM). Please bring your student's admission number or student ID when collecting results.</p>
+        <span class="category">Academic</span>
+    </div>
+
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>&copy; 2026 Buyende Seed Secondary School. All rights reserved.</p>
+    <p>Discipline and Hardwork | Quality Education for All</p>
+</footer>
+
+<script src="announcements.js"></script>
+
+</body>
+</html>

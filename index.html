@@ -1,0 +1,780 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buyende Seed Secondary School</title>
+<link rel="icon" type="image/png" href="badge.png">
+
+<style>
+
+/* ===== GENERAL STYLING ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== HEADER (UPDATED PROFESSIONAL LAYOUT) ===== */
+header {
+    display: flex; /* Arrange items in a row */
+    justify-content: space-between; /* Space between left, center, right */
+    align-items: center; /* Align vertically */
+    background: #1565C0; /* Blue */
+    color: white;
+    padding: 10px 20px;
+    border-bottom: 5px solid #FFD700; /* Gold separator */
+}
+
+/* LEFT: LOGO */
+.logo img {
+    width: 80px;
+    height: auto;
+    border-radius: 50%;
+    flex: 0 0 80px;
+    margin-right: 20px;
+}
+
+.header-center {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    justify-content: flex-start;
+}
+
+/* CENTER: SCHOOL INFO */
+.school-info {
+    text-align: center;
+    margin: 0;
+    flex: 1;
+}
+
+.school-info h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.school-motto {
+    text-align: center;
+    margin: 5px 0 0;
+}
+
+.school-motto p {
+    margin: 0;
+    font-style: italic;
+}
+
+/* RIGHT: CONTACT */
+.contact {
+    text-align: right;
+    font-size: 14px;
+}
+
+.contact p {
+    margin: 3px 0;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    background: #1565C0; /* Blue */
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #0D47A1;
+}
+
+nav a {
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: block;
+}
+
+nav a:hover {
+    background: #0D47A1; /* Darker blue */
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: #E3F2FD; /* Light blue */
+}
+
+/* BUTTON */
+.btn {
+    background: #1565C0; /* Blue */
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #0D47A1; /* Darker blue */
+}
+
+/* ===== VALUES SECTION ===== */
+.values-section {
+    padding: 40px 20px;
+    background: #E3F2FD; /* Light blue */
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.value-card {
+    background: white;
+    border-left: 5px solid #1565C0; /* Blue */
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.value-card h3 {
+    margin-top: 0;
+    color: #1565C0; /* Blue */
+    font-size: 20px;
+}
+
+.value-card p {
+    margin: 12px 0 0;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* ===== PHOTOS SECTION ===== */
+.photos-section {
+    padding: 40px 20px;
+    background: #E3F2FD; /* Light blue */
+}
+
+.photos-section .section-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.photos-section .section-header h2 {
+    margin: 0;
+    color: #1565C0; /* Blue */
+    font-size: 28px;
+}
+
+/* ===== IMAGE MARQUEE ===== */
+.image-marquee {
+    overflow: hidden;
+    background: #E3F2FD; /* Light blue */
+    padding: 20px 0;
+}
+
+.marquee-track {
+    display: flex;
+    width: calc(200% + 40px);
+    animation: marquee 20s linear infinite;
+}
+
+.marquee-track:hover {
+    animation-play-state: paused;
+}
+
+.marquee-item {
+    flex: 0 0 auto;
+    margin-right: 20px;
+}
+
+.marquee-item img {
+    display: block;
+    height: 300px;
+    width: auto;
+    min-width: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.hero .background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    filter: brightness(0.7);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px 35px;
+    border-radius: 14px;
+    max-width: 760px;
+    text-align: center;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+}
+
+.hero-content h2,
+.hero-content p {
+    margin: 0 0 20px;
+}
+
+/* ===== HEADTEACHER WELCOME SECTION ===== */
+.welcome-section {
+    padding: 50px 50px;
+    background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+}
+
+.welcome-container {
+    max-width: 900px;
+    margin: 50px 50px auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.welcome-image {
+    flex: 0 0 280px;
+}
+
+.welcome-image img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    border: 4px solid #1565C0; /* Blue */
+}
+
+.welcome-content {
+    flex: 1;
+    min-width: 280px;
+}
+
+.welcome-content h2 {
+    color: #1565C0; /* Blue */
+    margin-top: 0;
+    font-size: 32px;
+}
+
+.welcome-content .headteacher-name {
+    color: #1565C0; /* Blue */
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.welcome-content h2 {
+    color: #1565C0; /* Blue */
+    margin-top: 0;
+    font-size: 32px;
+}
+
+.welcome-content .welcome-message {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 15px;
+}
+
+.welcome-content .welcome-message p {
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.welcome-content p {
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.image-marquee {
+    overflow: hidden;
+    background: #f2f7ff;
+    padding: 20px 0;
+}
+
+/* ===== LOCATION SECTION ===== */
+.location-section {
+    background: #E3F2FD; /* Light blue */
+    padding: 30px;
+    margin: 50px 50px;
+    border-radius: 8px;
+    border-left: 5px solid #1565C0; /* Blue */
+}
+
+.location-section h3 {
+    color: #1565C0; /* Blue */
+    margin-top: 0;
+}
+
+/* ===== ADMINISTRATORS SECTION ===== */
+.leaders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 50px 50px;
+}
+
+.leader-card {
+    background: linear-gradient(135deg, #1565C0 0%, #1976D2 100%);
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.leader-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2);
+}
+
+.leader-card .title {
+    font-size: 12px;
+    text-transform: uppercase;
+    opacity: 0.9;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.leader-card h4 {
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.leader-card p {
+    margin: 16px 0;
+    font-size: 14px;
+    opacity: 0.95;
+}
+
+/* ===== LEADER PHOTO ===== */
+.leader-photo {
+    width: 120px;
+    height: 150px;
+    margin: 5px auto 15px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 3px solid white;
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.leader-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.leader-photo-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #ffffff 0%, #e6e6e6 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    color: #999;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #05080a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ===== ANNOUNCEMENT MODAL ===== */
+#announcementModal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.announcement-modal-content {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    animation: slideIn 0.8s ease-out;
+}
+
+#announcementModal.slide-in .announcement-modal-content {
+    animation: slideIn 0.8s ease-out;
+}
+
+#announcementModal.slide-out .announcement-modal-content {
+    animation: slideOut 0.5s ease-in;
+}
+
+/* Slide in animation from bottom */
+@keyframes slideIn {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Slide out animation to bottom */
+@keyframes slideOut {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+}
+
+.announcement-modal-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.announcement-modal-title {
+    color: #1565C0;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.announcement-modal-message {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+/* ===== ANNOUNCEMENT BANNER ===== */
+#announcementBanner {
+    background: linear-gradient(90deg, #008000 0%, #008000 50%, #007bff 100%);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    overflow: hidden;
+    border-bottom: 3px solid #1565C0;
+    position: relative;
+}
+
+#announcementBanner.slide-in {
+    animation: slideInHorizontal 0.8s ease-out;
+}
+
+.announcement-text {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 16px;
+    white-space: nowrap;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.announcement-category {
+    background: #1565C0;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* Slide in animation from right to left */
+@keyframes slideInHorizontal {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <div class="header-center">
+        <div class="logo">
+            <img src="badge.png" alt="School Badge">
+        </div>
+
+        <div class="school-info">
+            <h1>BUYENDE SEED SECONDARY SCHOOL</h1>
+            <div class="school-motto">
+                <p>DISCIPLINE AND HARDWORK</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact">
+        <p>Buyende  District, Uganda</p>
+        <p>Tel: +256757958430</p>
+        <p>Email: buyendeseedss@gmail.com</p>
+    </div>
+</header>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academics.html">Academics</a>
+    <a href="cocurricular.html">Cocurricular</a>
+    <a href="contact.html">Contact</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="announcements.html">Announcements</a>
+</nav>
+
+<!-- ===== ANNOUNCEMENT BANNER ===== -->
+<div id="announcementBanner">
+    <span class="announcement-text" id="announcementText">Welcome to Buyende Seed Secondary School</span>
+    <span class="announcement-category" id="announcementCategory">News</span>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <video class="background-video" autoplay muted loop playsinline>
+        <source src="buyende.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <div class="hero-content">
+        <h2>Welcome to Buyende Seed Secondary School</h2>
+        <p>Empowering students with knowledge and skills for the future.</p>
+        <a href="admissions.html" class="btn">Apply Now</a>
+    </div>
+</section>
+
+<section class="photos-section">
+    <div class="section-header">
+        <h2>School Photos</h2>
+    </div>
+    <section class="image-marquee" aria-label="School photo marquee">
+        <div class="marquee-track">
+            <div class="marquee-item"><img src="frontview.jpg" alt="School Image 1"></div>
+            <div class="marquee-item"><img src="assembly.jpg" alt="School Image 3"></div>
+            <div class="marquee-item"><img src="Flag.jpg" alt="School Image 4"></div>
+            <div class="marquee-item"><img src="frontview.jpg" alt="School Image 1"></div>
+            <div class="marquee-item"><img src="assembly.jpg" alt="School Image 3"></div>
+            <div class="marquee-item"><img src="Flag.jpg" alt="School Image 4"></div>
+        </div>
+    </section>
+</section>
+
+<section class="welcome-section">
+    <div class="welcome-container">
+        <div class="welcome-image">
+            <img src="headteacher.jpg" alt="Headteacher">
+        </div>
+        <div class="welcome-content">
+            <p class="headteacher-name">Mr. Julius Tamale — Headteacher</p>
+            <h2>Welcome to Buyende Seed Secondary School</h2>
+            <div class="welcome-message">
+                <p>Dear Parents, Students, and Visitors,</p>
+                <p>Warm greetings to you all.</p>
+                <p>On behalf of the entire school community, I would like to extend a heartfelt welcome to you and your children to Buyende Seed Secondary School. We are honored that you have entrusted us with the responsibility of nurturing and educating your children.</p>
+                <p>At Buyende Seed SS, we are committed to providing quality education that promotes academic excellence, discipline, and the development of good moral values. Our dedicated staff works tirelessly to create a surpportive and engaging learning environment where every learner is encouraged to reach their full potential.</p>
+                <p>We believe that education is a partnership between the school and parents. Your involvement and support play a vital role in the success of your children. We therefore encourage open communication and active participation in schoolactivities.</p>
+                <p>As we begin this academic journy together, we look forward to working hand with you to shape a bright future for our learners.</p>
+                <p>Thank you for choosing Buyende Seed Secondary School.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="values-section">
+    <div class="values-grid">
+        <article class="value-card">
+            <h3>Mission</h3>
+            <p>To provide quality education that develops intellectually sound, morally upright, and socially responsible citizens.</p>
+        </article>
+        <article class="value-card">
+            <h3>Vision</h3>
+            <p>To be a center of excellence in secondary education, known for academic achievement and character development.</p>
+        </article>
+        <article class="value-card">
+            <h3>Motto</h3>
+            <p>Discipline and Hard Work — guiding every student toward excellence and strong character.</p>
+        </article>
+    </div>
+</section>
+<main>
+    <div class="container">
+
+        <!-- SCHOOL ORIGIN -->
+
+        <h2 style="text-align: center;">Origin of the School</h2>
+        <div class="location-section">
+            <h3>A Brief History</h3>
+            <p>
+                Buyende Seed Secondary School was established in 1995 in Buyende District, Namusita Subcounty, along Kadebede road 1km from Namusita trading centre with a vision to provide quality secondary education in the Buyende District. 
+                Founded by a dedicated group of educators and community leaders, the school has grown to become one of the most respected 
+                educational institutions in the region.
+            </p>
+            <p>
+                The school's name "Seed" reflects its core mission: to plant seeds of knowledge, character, and excellence in the minds of young learners, 
+                fostering future leaders and responsible citizens.
+            </p>
+            <p>
+                <strong>Mission:</strong> To provide quality education that develops intellectually sound, morally upright, and socially responsible citizens.
+            </p>
+            <p>
+                <strong>Vision:</strong> To be a center of excellence in secondary education, known for academic achievement and character development.
+            </p>
+            <p><strong>Core Values:</strong> Discipline, Integrity, Excellence, Respect, and Hard Work</p>
+            <p>
+                Over the past two decades, the school has produced numerous graduates who have gone on to excel in universities and professional careers worldwide, 
+                a testament to the quality of education and mentorship provided.
+            </p>
+        </div>
+
+        <!-- TOP ADMINISTRATORS -->
+        <h2 style="text-align: center;">School Administration</h2>
+        <p style="text-align: center;">Our experienced and dedicated administration team guides the school towards excellence in education.</p>
+        <div class="leaders-grid">
+            <div class="leader-card">
+                <div class="title">Headteacher</div>
+                <div class="leader-photo">
+                    <img src="headteacher.jpg" alt="Mr. Julius Tamale">
+                </div>
+                <h4>Mr.Julius Tamale </h4>
+                <p>M.Ed. Educational Management</p>
+                <p>Experience: 15+ years</p>
+                <p style="font-size: 13px; margin-top: 10px;">Visionary leader committed to academic excellence and school development</p>
+            </div>
+
+            <div class="leader-card">
+                <div class="title">Deputy Headteacher</div>
+                <div class="leader-photo">
+                    <img src="deputy.jpg" alt="Mrs. Besweri Ndikabona">
+                </div>
+                <h4>Mrs. Besweri Ndikabona</h4>
+                <p>B.Sc. Education (Science)</p>
+                <p>Experience: 12+ years</p>
+                <p style="font-size: 13px; margin-top: 10px;">Oversees academic programs and student discipline</p>
+            </div>
+
+            <div class="leader-card">
+                <div class="title">Director of Studies (DOS)</div>
+                <div class="leader-photo">
+                    <img src="academics.jpg" alt="Ms. Emily Namusoke">
+                </div>
+                <h4>Mr. David Musoke</h4>
+                <p>M.Sc. Curriculum Development</p>
+                <p>Experience: 11+ years</p>
+                <p style="font-size: 13px; margin-top: 10px;">Manages curriculum implementation and academic quality assurance</p>
+            </div>
+        </div>
+
+        <!-- TOP STUDENT LEADERS -->
+        <h2 style="text-align: center;">Student Leaders</h2>
+        <p style="text-align: center;">Our outstanding student leaders represent the excellence and responsibility of our school values.</p>
+        <div class="leaders-grid">
+            <div class="leader-card">
+                <div class="title">Head Boy</div>
+                <div class="leader-photo">
+                    <img src="headboy.jpg" alt="Albin Kipchoge">
+                </div>
+                <h4>Albin Kipchoge</h4>
+                <p>Senior 6 | Science Stream</p>
+                <p>Award: Best All-Round Student 2025</p>
+                <p style="font-size: 13px; margin-top: 10px;">Leads with integrity, promoting academic excellence and school values</p>
+            </div>
+
+            <div class="leader-card">
+                <div class="title">Head Girl</div>
+                <div class="leader-photo">
+                    <img src="headgirl.jpg" alt="Namirembe Grace">
+                </div>
+                <h4>Namirembe Grace</h4>
+                <p>Senior 6 | Arts Stream</p>
+                <p>Award: Leadership Excellence 2025</p>
+                <p style="font-size: 13px; margin-top: 10px;">Dedicated to student welfare and school community development</p>
+            </div>
+        </div>
+    </div>
+</main>
+<!-- ===== FOOTER ===== -->
+<footer>
+    <div style="display: flex; justify-content: space-around; flex-wrap: wrap; margin-bottom: 20px;">
+        <div style="min-width: 150px; margin: 10px;">
+            <h4>Quick Links</h4>
+            <ul style="list-style: none; padding: 0;">
+                <li><a href="index.html" style="color: white; text-decoration: none;">Home</a></li>
+                <li><a href="about.html" style="color: white; text-decoration: none;">About Us</a></li>
+                <li><a href="academics.html" style="color: white; text-decoration: none;">Academics</a></li>
+            </ul>
+        </div>
+        <div style="min-width: 150px; margin: 10px;">
+            <h4>More</h4>
+            <ul style="list-style: none; padding: 0;">
+                <li><a href="admissions.html" style="color: white; text-decoration: none;">Admissions</a></li>
+                <li><a href="cocurricular.html" style="color: white; text-decoration: none;">Cocurricular</a></li>
+                <li><a href="contact.html" style="color: white; text-decoration: none;">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <p>&copy; 2026 Buyende Seed Secondary School. All Rights Reserved.</p>
+     <p>Contact Us:
+        <a href="tel:+256757958430">+256757958430</a>
+    </p>
+    <a href="mailto:buyendeseedss@gmail.com">buyendeseedss@gmail.com</a>
+</footer>
+
+<script src="announcements.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,317 @@
+/* ===== GENERAL STYLING ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #E3F2FD; /* Light blue */
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1565C0; /* Blue */
+    color: white;
+    padding: 10px 20px;
+    border-bottom: 5px solid #FFD700; /* Gold separator */
+}
+
+/* LEFT: LOGO */
+.logo img {
+    width: 80px;
+    height: auto;
+    border-radius: 50%;
+}
+
+/* CENTER: TITLE */
+.header-title {
+    text-align: center;
+    flex: 1;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* RIGHT: ADDRESS */
+.address {
+    text-align: right;
+    font-size: 14px;
+}
+
+/* LEFT: LOGO */
+.logo img {
+    width: 80px;
+    height: auto;
+    border-radius: 50%;
+    flex: 0 0 80px;
+    margin-right: 20px;
+}
+
+/* HEADER CENTER */
+.header-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    justify-content: flex-start;
+}
+
+/* CENTER: SCHOOL INFO */
+.school-info {
+    text-align: center;
+    margin: 0;
+    flex: 1;
+}
+
+.school-info h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.school-motto {
+    text-align: center;
+    margin: 5px 0 0;
+}
+
+.school-motto p {
+    margin: 0;
+    font-style: italic;
+}
+
+/* RIGHT: CONTACT */
+.contact {
+    text-align: right;
+    font-size: 14px;
+}
+
+.contact p {
+    margin: 3px 0;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    background: #1565C0; /* Blue */
+    display: flex;
+    justify-content: center;
+    border-bottom: 2px solid #0D47A1;
+}
+
+nav a {
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #0D47A1; /* Darker blue */
+}
+
+/* ===== MAIN CONTENT ===== */
+.container {
+    padding: 30px;
+}
+
+/* SECTION HEADINGS */
+h2 {
+    color: #1565C0; /* Blue */
+}
+
+/* CARD STYLE */
+.card {
+    background: #BBDEFB; /* Light blue */
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 5px solid #1565C0; /* Blue */
+}
+
+/* BUTTON STYLE */
+.btn {
+    display: inline-block;
+    background: #1565C0; /* Blue */
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #0D47A1; /* Darker blue */
+}
+
+/* ===== WHATSAPP BUTTON ===== */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #070b0f; /* Blue */
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ===== ACADEMICS PAGE STYLES ===== */
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #E3F2FD; /* Light blue */
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #5D4037;
+}
+
+/* DIRECTOR SECTION */
+.director-section {
+    display: flex;
+    gap: 20px;
+    background: #EFEBE9;
+    border-left: 5px solid #5D4037;
+    padding: 20px;
+    border-radius: 5px;
+    flex-wrap: wrap;
+}
+
+.director-section img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.director-section .message {
+    flex: 1;
+    font-style: italic;
+}
+
+/* DEPARTMENTS */
+.departments {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.department-card {
+    background: white;
+    flex: 1 1 250px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.department-card i {
+    font-size: 60px;
+    color: #5D4037;
+}
+
+/* FACILITIES */
+.facilities {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.facility-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.facility-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* CO-CURRICULAR */
+.co-curricular {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.support-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.support-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* ===== ANNOUNCEMENT BANNER ===== */
+#announcementBanner {
+    background: linear-gradient(90deg, #00FF00 0%, #1976D2 100%);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    overflow: hidden;
+    border-bottom: 3px solid #0D47A1;
+    position: relative;
+}
+
+#announcementBanner.slide-in {
+    animation: slideInHorizontal 0.8s ease-out;
+}
+
+.announcement-text {
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    white-space: nowrap;
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.announcement-category {
+    background: #0D47A1;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* Slide in animation from right to left */
+@keyframes slideInHorizontal {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
